@@ -19,7 +19,7 @@ To add a game or report a status change, see [Submitting a report](#submitting-a
 
 | Status | Games | Share |
 |:--|--:|--:|
-| ![Playable][playable] | 5 | 14.28% |
+| ![Playable][playable] | 1 | 14.28% |
 | ![Ingame][ingame] | 5 | 85.71% |
 | ![Intro][intro] | 0 | 0% |
 | ![Loadable][loadable] | 0 | 0% |
